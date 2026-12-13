@@ -3,7 +3,7 @@
 ## 👋 Ahem... I'm Keymii, nice to meet you 
 Homepage: [https://sites.google.com/view/abhijat-bharadwaj/](https://sites.google.com/view/abhijat-bharadwaj/)
 
-Hi, I am a Final Year student at Indian Institute of Technology Bombay (IITB), India. I’m currently working on ML Explainability and Efficiency. Feel free to ask me about anything you want, I'm happy to help. Reach me at:
+Hi, I am an Electrical Engineer and Computer Vision researcher. I’m currently interested in AI Explainability and Efficiency. Feel free to ask me about anything you want, I'm happy to help. Reach me at:
 
 [![Yahoo Mail!](https://img.shields.io/badge/Yahoo!&nbsp;Mail-6001D2?style=for-the-badge&logo=Yahoo!&logoColor=white)](mailto:bharadwaj.abhijat@yahoo.com) &nbsp;&nbsp;
 [![LinkedIn: Abhijat Bharadwaj](https://img.shields.io/badge/abhijat%20bharadwaj-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhijat-bharadwaj-459b26227/) &nbsp;&nbsp;
